@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.ScrollPane?>
+<?import javafx.scene.control.Separator?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.ColumnConstraints?>
+<?import javafx.scene.layout.GridPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.StackPane?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="779.0" prefWidth="1597.0" xmlns="http://javafx.com/javafx/24.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="org.example.smoothieshop.Menu.MenuCartController">
+
+    <!-- Top Title Bar -->
+    <AnchorPane prefHeight="82.0" prefWidth="1597.0" style="-fx-background-color: #A8D47A;" AnchorPane.leftAnchor="0.0" AnchorPane.rightAnchor="0.0" AnchorPane.topAnchor="0.0">
+        <children>
+            <ImageView fitHeight="60.0" fitWidth="73.0" layoutX="25.0" layoutY="11.0" pickOnBounds="true" preserveRatio="true" style="-fx-cursor: hand;">
+                <image>
+                    <Image url="@../Images/RLogo.png" />
+                </image>
+            </ImageView>
+            <Label layoutX="104.0" layoutY="23.0" text="Mandalay Mix &amp; Bake" textFill="#ef0606">
+                <font>
+                    <Font size="24.0" />
+                </font>
+            </Label>
+            <Button layoutX="1401.0" layoutY="24.0" mnemonicParsing="false" onAction="#GoToBack" prefHeight="34.0" prefWidth="86.0" style="-fx-background-color: #D0E6B1; -fx-border-radius: 10;-fx-cursor: hand;" text="HomePage" />
+
+            <!-- Search field with embedded clear button -->
+            <HBox alignment="CENTER_RIGHT" layoutX="649.0" layoutY="22.0" style="-fx-background-color: white; -fx-border-color: #ccc; -fx-border-radius: 4;">
+                <TextField fx:id="searchField" prefHeight="35.0" prefWidth="350.0" promptText="Search menu items by name..." style="-fx-font-size: 14px; -fx-padding: 5 30 5 10; -fx-background-color: transparent; -fx-border-width: 0;" />
+                <Button mnemonicParsing="false" onAction="#clearSearch" prefHeight="25.0" prefWidth="25.0" style="-fx-background-color: transparent; -fx-text-fill: #666; -fx-font-weight: bold; -fx-cursor: hand; -fx-padding: 0;" text="✕" HBox.hgrow="NEVER" />
+            </HBox>
+        </children>
+    </AnchorPane>
+
+    <!-- Main Content Area -->
+    <VBox layoutY="82.0" prefHeight="697.0" prefWidth="1597.0" AnchorPane.bottomAnchor="0.0" AnchorPane.leftAnchor="0.0" AnchorPane.rightAnchor="0.0" AnchorPane.topAnchor="82.0">
+        <children>
+
+            <!-- Today's Special Menu Label with LED Scrolling Effect -->
+            <StackPane alignment="CENTER_RIGHT" xmlns:fx="http://javafx.com/fxml">
+                <Label fx:id="forLedText" alignment="CENTER" maxWidth="Infinity" style="-fx-text-fill: red; -fx-font-size: 18px; -fx-font-weight: bold; -fx-padding: 10;" text="Today's Special Menu - Try Our Freshly Baked Croissants &amp; Coffee! ">
+                    <font>
+                        <Font name="Consolas" size="18.0" />
+                    </font>
+                </Label>
+            </StackPane>
+
+            <!-- Menu and Cart Container -->
+            <HBox prefHeight="637.0" prefWidth="1597.0" spacing="20.0">
+                <children>
+                    <!-- Menu Section (75%) -->
+                    <VBox maxWidth="1200.0" prefWidth="1200.0" style="-fx-background-color: #D0E6B1;" HBox.hgrow="ALWAYS">
+                        <ScrollPane fx:id="scrollPane" fitToHeight="true" fitToWidth="true" prefHeight="637.0" prefWidth="1200.0">
+                            <content>
+                                <GridPane fx:id="menuGrid" hgap="20" style="-fx-padding: 20;" vgap="20">
+                                    <!-- Column constraints for responsive layout -->
+                                    <columnConstraints>
+                                        <ColumnConstraints hgrow="ALWAYS" minWidth="200.0" prefWidth="200.0" />
+                                        <ColumnConstraints hgrow="ALWAYS" minWidth="200.0" prefWidth="200.0" />
+                                        <ColumnConstraints hgrow="ALWAYS" minWidth="200.0" prefWidth="200.0" />
+                                        <ColumnConstraints hgrow="ALWAYS" minWidth="200.0" prefWidth="200.0" />
+                                    </columnConstraints>
+                                </GridPane>
+                            </content>
+                        </ScrollPane>
+                    </VBox>
+
+                    <!-- Cart Section (25%) -->
+                    <VBox fx:id="cartContainer" maxWidth="400.0" minWidth="350.0" prefHeight="637.0" prefWidth="380.0" style="-fx-background-color: #D0E6B1; -fx-padding: 10;" HBox.hgrow="NEVER" />
+                </children>
+            </HBox>
+        </children>
+    </VBox>
+</AnchorPane>

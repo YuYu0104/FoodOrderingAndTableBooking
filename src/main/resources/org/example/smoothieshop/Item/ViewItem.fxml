@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.layout.AnchorPane?>
+
+<AnchorPane prefHeight="456.0" prefWidth="607.0" stylesheets="@../Style.css" xmlns="http://javafx.com/javafx/24.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="org.example.smoothieshop.Admin.Item.ViewItemController">
+   <children>
+      <TableView fx:id="itemTable" layoutX="109.0" layoutY="37.0" prefHeight="456.0" prefWidth="607.0">
+         <columns>
+            <TableColumn fx:id="colId" prefWidth="120.0" text="ID" />
+            <TableColumn fx:id="colSource" prefWidth="120.0" text="Source" />
+            <TableColumn fx:id="colName" prefWidth="120.0" text="Name" />
+            <TableColumn fx:id="colPrice" prefWidth="120.0" text="Price" />
+            <TableColumn fx:id="colStock" prefWidth="119.20001220703125" text="Stock" />
+         </columns>
+      </TableView>
+   </children>
+</AnchorPane>

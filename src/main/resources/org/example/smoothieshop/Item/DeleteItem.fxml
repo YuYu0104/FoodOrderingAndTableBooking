@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.layout.AnchorPane?>
+
+<AnchorPane prefHeight="454.0" prefWidth="690.0" stylesheets="@../Style.css" xmlns="http://javafx.com/javafx/24.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="org.example.smoothieshop.Admin.Item.DeleteItemController">
+    <children>
+
+          <TableView fx:id="itemTable" layoutX="90.0" layoutY="37.0" prefHeight="459.0" prefWidth="687.0">
+              <columns>
+                  <TableColumn fx:id="colId" prefWidth="65.59997868537903" text="ID" />
+                  <TableColumn fx:id="colSource" prefWidth="84.0" text="Source" />
+                  <TableColumn fx:id="colName" prefWidth="124.0" text="Name" />
+            <TableColumn fx:id="colPrice" prefWidth="83.20001220703125" text="Price" />
+                  <TableColumn fx:id="colImagePath" prefWidth="136.0" text="ImagePath" />
+                  <TableColumn fx:id="colStock" prefWidth="84.7999267578125" text="Stock" />
+                  <TableColumn fx:id="colAction" prefWidth="100.0" text="Action" />
+              </columns>
+          </TableView>
+    </children>
+</AnchorPane>

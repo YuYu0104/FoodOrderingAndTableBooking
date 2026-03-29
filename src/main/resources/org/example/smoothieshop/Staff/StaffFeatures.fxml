@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.effect.DropShadow?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.shape.Circle?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane prefHeight="920.0" prefWidth="1878.0" stylesheets="@../Style.css" xmlns="http://javafx.com/javafx/24.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="org.example.smoothieshop.Staff.StaffFeaturesController">
+   <children>
+      <AnchorPane prefHeight="1080.0" prefWidth="322.0" style="-fx-background-color: #A8D47A;">
+         <children>
+            <ImageView fitHeight="81.0" fitWidth="79.0" layoutX="24.0" layoutY="21.0" pickOnBounds="true" preserveRatio="true">
+               <image>
+                  <Image url="@../Images/REmployee2.png" />
+               </image>
+            </ImageView>
+            <Label layoutX="122.0" layoutY="34.0" text="Staff" textFill="#e10707">
+               <font>
+                  <Font size="36.0" />
+               </font>
+            </Label>
+            <VBox layoutY="130.0" prefWidth="322.0" spacing="5.0">
+               <children>
+                  <!-- Add Dashboard and Profile buttons -->
+                  <Button onAction="#GoToProfile" style="-fx-cursor: hand;" styleClass="menu-button" text="My Profile" />
+                  <Button onAction="#GoToOrderConfirm" style="-fx-cursor: hand;" styleClass="menu-button" text="Order Confirm" />
+                  <Button onAction="#GoToViewTableBooking" style="-fx-cursor: hand;" styleClass="menu-button" text="View TableBooked" />
+               </children>
+            </VBox>
+         </children>
+      </AnchorPane>
+      <AnchorPane layoutX="322.0" prefHeight="999.0" prefWidth="1509.0" style="-fx-background-color: #ffffff;">
+         <children>
+            <ImageView fitHeight="212.0" fitWidth="369.0" layoutY="613.0" opacity="0.45" pickOnBounds="true" preserveRatio="true">
+               <image>
+                  <Image url="@../Images/Rwave1.png" />
+               </image>
+            </ImageView>
+            <ImageView fitHeight="308.0" fitWidth="403.0" layoutX="958.0" layoutY="492.0" opacity="0.4" pickOnBounds="true" preserveRatio="true" rotate="180.0">
+               <image>
+                  <Image url="@../Images/Rwave1.png" />
+               </image>
+            </ImageView>
+            <AnchorPane fx:id="contentArea" layoutX="174.0" layoutY="123.0" prefHeight="522.0" prefWidth="762.0" />
+            <AnchorPane prefHeight="98.0" prefWidth="1237.0">
+               <children>
+
+                  <!-- Staff Circle/Avatar -->
+                  <Circle fx:id="staffCircle" layoutX="1150" layoutY="48" radius="18" style="-fx-cursor: hand; -fx-stroke: #ff6b6b; -fx-stroke-width: 3;">
+                     <effect>
+                        <DropShadow color="rgba(0,0,0,0.3)" offsetX="0" offsetY="2" radius="8" />
+                     </effect>
+                  </Circle>
+
+                  <Label fx:id="userNameLabel" layoutX="1141" layoutY="30" style="-fx-cursor: hand;                                 -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.5), 2, 0.5, 0, 1);                                 -fx-font-size: 16px;                                 -fx-font-weight: bold;" text="S" textFill="white" />
+
+                  <Button layoutX="1220.0" layoutY="32.0" mnemonicParsing="false" onAction="#GoToHomePage" prefHeight="40.0" prefWidth="114.0" style="-fx-border-radius: 10; -fx-background-color: #f44336; -fx-text-fill: white; -fx-cursor: hand" text="Log out">
+                     <font>
+                        <Font size="18.0" />
+                     </font>
+                  </Button>
+               </children>
+            </AnchorPane>
+            <Button layoutX="47.0" layoutY="39.0" mnemonicParsing="false" onAction="#GoToHomePage" prefHeight="40.0" prefWidth="114.0" style="-fx-border-radius: 10; -fx-background-color: #A8D47A; -fx-cursor: hand" text="Log Out">
+               <font>
+                  <Font size="18.0" />
+               </font>
+            </Button>
+         </children>
+      </AnchorPane>
+   </children>
+</AnchorPane>

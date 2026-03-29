@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.ColumnConstraints?>
+<?import javafx.scene.layout.GridPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.RowConstraints?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane prefHeight="650.0" prefWidth="1100.0" style="-fx-background-color: #f8f8f8;" xmlns="http://javafx.com/javafx/24.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="org.example.smoothieshop.Admin.Item.CRUDItemController">
+
+    <!-- Main Layout -->
+    <HBox prefHeight="1200.0" prefWidth="1200.0" spacing="20" AnchorPane.bottomAnchor="20" AnchorPane.leftAnchor="20" AnchorPane.rightAnchor="20" AnchorPane.topAnchor="20">
+
+        <!-- Left Side: Item Table -->
+        <VBox prefWidth="700" spacing="10">
+            <Label text="Item List" textFill="#7bb661">
+                <font>
+                    <Font size="24.0" />
+                </font>
+            </Label>
+
+            <TableView fx:id="itemTable" prefHeight="550">
+                <columns>
+                    <TableColumn fx:id="colId" prefWidth="50.0" text="ID" />
+                    <TableColumn fx:id="colSource" prefWidth="100.0" text="Source" />
+                    <TableColumn fx:id="colName" prefWidth="150.0" text="Name" />
+                    <TableColumn fx:id="colPrice" prefWidth="80.0" text="Price" />
+                    <TableColumn fx:id="colStock" prefWidth="80.0" text="Stock" />
+                    <TableColumn fx:id="colImagePath" prefWidth="150.0" text="Image Path" />
+                </columns>
+            </TableView>
+        </VBox>
+
+        <!-- Right Side: Add/Edit Form -->
+        <VBox prefWidth="350" spacing="15">
+            <Label text="Add / Edit Item" textFill="#8b5a2b">
+                <font>
+                    <Font size="20.0" />
+                </font>
+            </Label>
+
+            <!-- Form Fields -->
+            <GridPane hgap="10" vgap="15">
+                <columnConstraints>
+                    <ColumnConstraints prefWidth="100" />
+                    <ColumnConstraints prefWidth="200" />
+                </columnConstraints>
+
+                <!-- Row 0: ID -->
+                <Label text="Item ID:" textFill="#666666" GridPane.columnIndex="0" GridPane.rowIndex="0" />
+                <TextField fx:id="txtItemId" editable="false" GridPane.columnIndex="1" GridPane.rowIndex="0" />
+
+                <!-- Row 1: Source -->
+                <Label text="Source:" textFill="#666666" GridPane.columnIndex="0" GridPane.rowIndex="1" />
+                <TextField fx:id="txtSource" GridPane.columnIndex="1" GridPane.rowIndex="1" />
+
+                <!-- Row 2: Name -->
+                <Label text="Name:" textFill="#666666" GridPane.columnIndex="0" GridPane.rowIndex="2" />
+                <TextField fx:id="txtName" GridPane.columnIndex="1" GridPane.rowIndex="2" />
+
+                <!-- Row 3: Price -->
+                <Label text="Price:" textFill="#666666" GridPane.columnIndex="0" GridPane.rowIndex="3" />
+                <TextField fx:id="txtPrice" GridPane.columnIndex="1" GridPane.rowIndex="3" />
+
+                <!-- Row 4: Stock -->
+                <Label text="Stock:" textFill="#666666" GridPane.columnIndex="0" GridPane.rowIndex="4" />
+                <TextField fx:id="txtStock" GridPane.columnIndex="1" GridPane.rowIndex="4" />
+
+                <!-- Row 5: Image -->
+                <Label text="Image:" textFill="#666666" GridPane.columnIndex="0" GridPane.rowIndex="5" />
+                <HBox spacing="5" GridPane.columnIndex="1" GridPane.rowIndex="5">
+                    <TextField fx:id="txtImagePath" editable="false" prefWidth="140" />
+                    <Button fx:id="btnChooseImage" onAction="#chooseImage" style="-fx-background-color: #A8D47A; -fx-cursor: hand;" text="..." />
+                </HBox>
+
+                <!-- Row 6: Image Preview -->
+                <Label text="Preview:" textFill="#666666" GridPane.columnIndex="0" GridPane.rowIndex="6" />
+                <ImageView fx:id="imgPreview" fitHeight="100" fitWidth="100" preserveRatio="true" GridPane.columnIndex="1" GridPane.rowIndex="6" />
+            <rowConstraints>
+               <RowConstraints />
+               <RowConstraints />
+               <RowConstraints />
+               <RowConstraints />
+               <RowConstraints />
+               <RowConstraints />
+               <RowConstraints />
+            </rowConstraints>
+            </GridPane>
+
+            <!-- Buttons -->
+            <HBox alignment="CENTER" spacing="10">
+                <Button fx:id="btnAdd" style="-fx-background-color: #4CAF50; -fx-text-fill: white; -fx-font-weight: bold; -fx-background-radius: 4; -fx-cursor: hand; -fx-padding: 8 16;" text="Add" />
+                <Button fx:id="btnUpdate" style="-fx-background-color: #2196F3; -fx-text-fill: white; -fx-font-weight: bold; -fx-background-radius: 4; -fx-cursor: hand; -fx-padding: 8 16;" text="Update" />
+                <Button fx:id="btnDelete" style="-fx-background-color: #f44336; -fx-text-fill: white; -fx-font-weight: bold; -fx-background-radius: 4; -fx-cursor: hand; -fx-padding: 8 16;" text="Delete" />
+                <Button fx:id="btnClear" style="-fx-background-color: #9E9E9E; -fx-text-fill: white; -fx-font-weight: bold; -fx-background-radius: 4; -fx-cursor: hand; -fx-padding: 8 16;" text="Clear" />
+            </HBox>
+
+            <!-- Search -->
+            <VBox spacing="5">
+                <Label text="Search Item:" textFill="#666666" />
+                <HBox spacing="10">
+                    <TextField fx:id="txtSearch" prefWidth="200" promptText="Search by name..." />
+                    <Button fx:id="btnSearch" style="-fx-background-color: #FF9800; -fx-text-fill: white; -fx-background-radius: 4; -fx-cursor: hand; -fx-padding: 5 10;" text="Search" />
+                </HBox>
+            </VBox>
+        </VBox>
+    </HBox>
+</AnchorPane>

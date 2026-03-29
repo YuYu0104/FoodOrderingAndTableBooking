@@ -1,0 +1,175 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.DatePicker?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.Spinner?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.ColumnConstraints?>
+<?import javafx.scene.layout.GridPane?>
+<?import javafx.scene.layout.Region?>
+<?import javafx.scene.layout.RowConstraints?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane prefHeight="822.0" prefWidth="1665.0" xmlns="http://javafx.com/javafx/24.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="org.example.smoothieshop.TableBooking.TableBookingController">
+
+    <!-- Image Carousel Section -->
+    <VBox layoutX="153.0" layoutY="20.0" prefHeight="339.0" prefWidth="1366.0" style="-fx-background-color: #f8f9fa; -fx-background-radius: 15; -fx-border-color: #e0e0e0; -fx-border-radius: 15; -fx-border-width: 1;">
+        <padding>
+            <Insets bottom="15" left="15" right="15" top="15" />
+        </padding>
+        <Label style="-fx-font-weight: bold; -fx-text-fill: #d32f2f; -fx-effect: dropshadow(gaussian, white, 2, 0.5, 0, 0);" text="Our Restaurant Ambiance">
+            <font>
+                <Font name="Segoe UI" size="28.0" />
+            </font>
+        </Label>
+      <AnchorPane prefHeight="274.0" prefWidth="1334.0">
+         <children>
+            <ImageView fitHeight="220.0" fitWidth="223.0" layoutX="436.0" layoutY="54.0" pickOnBounds="true" preserveRatio="true">
+               <image>
+                  <Image url="@../Images/table1.jpg" />
+               </image>
+            </ImageView>
+            <ImageView fitHeight="193.0" fitWidth="165.0" layoutX="774.0" layoutY="54.0" pickOnBounds="true" preserveRatio="true">
+               <image>
+                  <Image url="@../Images/table2.jpg" />
+               </image>
+            </ImageView>
+            <ImageView fitHeight="220.0" fitWidth="249.0" layoutX="110.0" layoutY="40.0" pickOnBounds="true" preserveRatio="true">
+               <image>
+                  <Image url="@../Images/table3.jpg" />
+               </image>
+            </ImageView>
+            <ImageView fitHeight="193.0" fitWidth="223.0" layoutX="1001.0" layoutY="87.0" pickOnBounds="true" preserveRatio="true">
+               <image>
+                  <Image url="@../Images/table4.jpg" />
+               </image>
+            </ImageView>
+         </children>
+      </AnchorPane>
+    </VBox>
+
+    <!-- Available Tables Section Background - Adjusted position -->
+    <AnchorPane fx:id="leftSection" layoutX="148.0" layoutY="385.0" prefHeight="388.0" prefWidth="650.0" style="-fx-background-color: #ffffff; -fx-background-radius: 10; -fx-border-color: #e0e0e0; -fx-border-radius: 10; -fx-border-width: 1;">
+
+        <!-- Available Tables Title -->
+        <Label layoutX="20.0" layoutY="20.0" style="-fx-font-size: 18px; -fx-font-weight: bold; -fx-text-fill: #2c3e50;" text="Available Tables">
+            <font>
+                <Font name="System Bold" size="18.0" />
+            </font>
+        </Label>
+
+        <!-- Subtitle -->
+        <Label layoutX="20.0" layoutY="50.0" style="-fx-font-size: 11px; -fx-text-fill: #7f8c8d;" text="Choose your preferred table from below:" />
+
+        <!-- Tables Grid - Updated for 18 tables (3 rows x 6 columns) -->
+        <GridPane fx:id="tableGrid" alignment="CENTER" hgap="10" layoutX="20.0" layoutY="80.0" prefHeight="260.0" prefWidth="610.0" vgap="10">
+            <padding>
+                <Insets bottom="5" left="5" right="5" top="5" />
+            </padding>
+            <columnConstraints>
+                <ColumnConstraints hgrow="ALWAYS" minWidth="75.0" prefWidth="75.0" />
+                <ColumnConstraints hgrow="ALWAYS" minWidth="75.0" prefWidth="75.0" />
+                <ColumnConstraints hgrow="ALWAYS" minWidth="75.0" prefWidth="75.0" />
+                <ColumnConstraints hgrow="ALWAYS" minWidth="75.0" prefWidth="75.0" />
+                <ColumnConstraints hgrow="ALWAYS" minWidth="75.0" prefWidth="75.0" />
+                <ColumnConstraints hgrow="ALWAYS" minWidth="75.0" prefWidth="75.0" />
+            </columnConstraints>
+            <rowConstraints>
+                <RowConstraints minHeight="65.0" prefHeight="65.0" vgrow="ALWAYS" />
+                <RowConstraints minHeight="65.0" prefHeight="65.0" vgrow="ALWAYS" />
+                <RowConstraints minHeight="65.0" prefHeight="65.0" vgrow="ALWAYS" />
+            </rowConstraints>
+        </GridPane>
+
+        <!-- Legend Background - Moved down to accommodate 3 rows -->
+        <AnchorPane layoutX="20.0" layoutY="350.0" prefHeight="60.0" prefWidth="610.0" style="-fx-background-color: #f8f9fa; -fx-background-radius: 6;">
+
+            <!-- Legend Title -->
+            <Label layoutX="10.0" layoutY="10.0" style="-fx-font-weight: bold; -fx-text-fill: #2c3e50; -fx-font-size: 10px;" text="Table Types Legend" />
+
+            <!-- Legend Items -->
+            <!-- Second Floor - Blue -->
+            <Region layoutX="10.0" layoutY="30.0" style="-fx-background-color: #3498db; -fx-pref-width: 12; -fx-pref-height: 12; -fx-border-radius: 2; -fx-background-radius: 2;" />
+            <Label layoutX="25.0" layoutY="28.0" style="-fx-text-fill: #2c3e50; -fx-font-size: 9px;" text="Second Floor" />
+
+            <!-- First Floor - Purple -->
+            <Region layoutX="120.0" layoutY="30.0" style="-fx-background-color: #9b59b6; -fx-pref-width: 12; -fx-pref-height: 12; -fx-border-radius: 2; -fx-background-radius: 2;" />
+            <Label layoutX="135.0" layoutY="28.0" style="-fx-text-fill: #2c3e50; -fx-font-size: 9px;" text="First Floor" />
+
+            <!-- Outdoor - Green -->
+            <Region layoutX="220.0" layoutY="30.0" style="-fx-background-color: #2ecc71; -fx-pref-width: 12; -fx-pref-height: 12; -fx-border-radius: 2; -fx-background-radius: 2;" />
+            <Label layoutX="235.0" layoutY="28.0" style="-fx-text-fill: #2c3e50; -fx-font-size: 9px;" text="Outdoor" />
+            <Region layoutX="316.0" layoutY="29.0" style="-fx-background-color: red; -fx-pref-width: 12; -fx-pref-height: 12; -fx-border-radius: 2; -fx-background-radius: 2;" />
+            <Region layoutX="336.0" layoutY="29.0" style="-fx-background-color: orange; -fx-pref-width: 12; -fx-pref-height: 12; -fx-border-radius: 2; -fx-background-radius: 2;" />
+            <Label layoutX="356.0" layoutY="29.0" style="-fx-text-fill: #2c3e50; -fx-font-size: 9px;" text="VIP" />
+
+        </AnchorPane>
+    </AnchorPane>
+
+    <!-- Booking Details Section Background - Adjusted position -->
+    <AnchorPane fx:id="rightSection" layoutX="822.0" layoutY="385.0" prefHeight="430.0" prefWidth="549.0" style="-fx-background-color: #A8D47A; -fx-background-radius: 10; -fx-border-color: #FDCB6E; -fx-border-radius: 10; -fx-border-width: 2;">
+
+        <!-- Booking Details Title -->
+        <Label layoutX="20.0" layoutY="15.0" style="-fx-font-size: 18px; -fx-font-weight: bold; -fx-text-fill: #2d3436;" text="Booking Details">
+            <font>
+                <Font name="System Bold" size="18.0" />
+            </font>
+        </Label>
+
+        <!-- Customer Name -->
+        <Label layoutX="29.0" layoutY="97.0" style="-fx-text-fill: #2d3436; -fx-font-size: 11px; -fx-font-weight: bold;" text="Full Name:" />
+        <TextField fx:id="customerNameField" layoutX="114.0" layoutY="90.0" prefWidth="120.0" promptText="Enter full name" style="-fx-font-size: 11px; -fx-pref-height: 30;" />
+
+        <!-- Phone Number -->
+        <Label layoutX="299.0" layoutY="97.0" style="-fx-text-fill: #2d3436; -fx-font-size: 11px; -fx-font-weight: bold;" text="Phone Number:" />
+        <TextField fx:id="phoneNumberField" layoutX="394.0" layoutY="90.0" prefWidth="128.0" promptText="Phone number" style="-fx-font-size: 11px; -fx-pref-height: 30;" />
+
+        <!-- Selected Table -->
+        <Label layoutX="18.0" layoutY="159.0" style="-fx-text-fill: #2d3436; -fx-font-size: 11px; -fx-font-weight: bold;" text="Selected Table:" />
+        <Label fx:id="selectedTableLabel" layoutX="115.0" layoutY="154.0" style="-fx-text-fill: #2d3436; -fx-font-weight: bold; -fx-background-color: white; -fx-padding: 5; -fx-background-radius: 4; -fx-font-size: 11px; -fx-alignment: center; -fx-pref-width: 120;" text="No table selected" />
+
+        <!-- Date Picker -->
+        <Label layoutX="306.0" layoutY="159.0" style="-fx-text-fill: #2d3436; -fx-font-size: 11px; -fx-font-weight: bold;" text="Choose Date:" />
+        <DatePicker fx:id="datePicker" layoutX="394.0" layoutY="152.0" prefWidth="128.0" style="-fx-font-size: 11px; -fx-pref-height: 30;" />
+
+        <!-- Start Hour -->
+        <Label layoutX="28.0" layoutY="226.0" style="-fx-text-fill: #2d3436; -fx-font-size: 11px; -fx-font-weight: bold;" text="Start Hour:" />
+        <Spinner fx:id="hourSpinner" editable="true" layoutX="115.0" layoutY="219.0" prefWidth="120.0" style="-fx-font-size: 11px; -fx-pref-height: 30;" />
+
+        <!-- Duration -->
+        <Label layoutX="284.0" layoutY="226.0" style="-fx-text-fill: #2d3436; -fx-font-size: 11px; -fx-font-weight: bold;" text="Duration (hours):" />
+        <Spinner fx:id="hoursSpinner" layoutX="396.0" layoutY="219.0" prefWidth="128.0" style="-fx-font-size: 11px; -fx-pref-height: 30;" />
+
+        <!-- Book Button - Centered -->
+        <Button fx:id="bookButton" layoutX="195.0" layoutY="284.0" onAction="#onBook" style="-fx-background-color: #11ae09; -fx-text-fill: white; -fx-font-weight: bold; -fx-cursor: hand; -fx-font-size: 14px; -fx-pref-height: 35; -fx-pref-width: 150; -fx-background-radius: 6; -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.2), 4, 0, 0, 2);" text="Book Table" />
+
+        <!-- Additional Info -->
+        <Label layoutX="25.0" layoutY="334.0" style="-fx-font-weight: bold; -fx-text-fill: #2d3436; -fx-font-size: 10px;" text="Booking Information:" />
+        <Label layoutX="22.0" layoutY="359.0" style="-fx-text-fill: #2d3436; -fx-font-size: 9px;" text="• Hours: 9:00 AM - 5:00 PM" />
+        <Label layoutX="22.0" layoutY="374.0" style="-fx-text-fill: #2d3436; -fx-font-size: 9px;" text="• Max booking: 3 hours" />
+
+    </AnchorPane>
+
+    <Button layoutX="1372.0" layoutY="51.0" mnemonicParsing="false" onAction="#goBack" prefHeight="40.0" prefWidth="114.0" style="-fx-border-radius: 10; -fx-background-color: #D0E6B1; -fx-cursor: hand;" text="HomePage">
+        <font>
+            <Font size="18.0" />
+        </font>
+    </Button>
+    <ImageView fitHeight="120.0" fitWidth="167.0" layoutX="-6.0" layoutY="702.0" opacity="0.4" pickOnBounds="true" preserveRatio="true">
+        <image>
+            <Image url="@../Images/Rwave1.png" />
+        </image>
+    </ImageView>
+    <ImageView fitHeight="150.0" fitWidth="200.0" layoutX="1381.0" layoutY="368.0" opacity="0.52" pickOnBounds="true" preserveRatio="true" rotate="180.0">
+        <image>
+            <Image url="@../Images/Rwave1.png" />
+        </image>
+    </ImageView>
+
+</AnchorPane>

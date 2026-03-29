@@ -1,0 +1,171 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.Separator?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.ColumnConstraints?>
+<?import javafx.scene.layout.GridPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.RowConstraints?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane prefHeight="850.0" prefWidth="1549.0" xmlns="http://javafx.com/javafx/24.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="org.example.smoothieshop.HomePage.AboutShopController">
+
+    <!-- Header Section -->
+    <AnchorPane layoutX="0.0" layoutY="0.0" prefHeight="120.0" prefWidth="1545.0" style="-fx-background-color: #A8D47A;">
+        <Label layoutX="702.0" layoutY="73.0" style="-fx-font-size: 16px; -fx-text-fill: #2c3e50;" text="Mandalay Mix  &amp; Bake" />
+      <Button layoutX="1373.0" layoutY="40.0" mnemonicParsing="false" onAction="#goBack" prefHeight="40.0" prefWidth="114.0" style="-fx-border-radius: 10; -fx-background-color: #D0E6B1; -fx-cursor: hand;" text="HomePage">
+         <font>
+            <Font size="18.0" />
+         </font>
+      </Button>
+      <Label layoutX="648.0" layoutY="30.0" style="-fx-font-weight: bold; -fx-text-fill: #d32f2f; -fx-effect: dropshadow(gaussian, white, 2, 0.5, 0, 0);" text="About Our Shop">
+         <font>
+            <Font name="Segoe UI" size="36.0" />
+         </font>
+      </Label>
+    </AnchorPane>
+
+    <!-- Main Content -->
+    <AnchorPane layoutX="346.0" layoutY="132.0" prefHeight="636.0" prefWidth="900.0" style="-fx-background-color: #ffffff; -fx-background-radius: 15; -fx-border-color: #e0e0e0; -fx-border-radius: 15; -fx-border-width: 1;">
+
+        <!-- Shop Image -->
+        <ImageView fitHeight="200.0" fitWidth="300.0" layoutX="50.0" layoutY="30.0" preserveRatio="true">
+            <image>
+                <Image  url="@../Images/Ravo1.png" />
+            </image>
+        </ImageView>
+
+        <!-- Shop Information -->
+        <VBox layoutX="380.0" layoutY="30.0" prefHeight="200.0" prefWidth="470.0" spacing="10">
+            <Label style="-fx-font-size: 24px; -fx-font-weight: bold; -fx-text-fill: #2c3e50;" text="Mandalay Mix  Bake Café">
+                <font>
+                    <Font name="System Bold" size="24.0" />
+                </font>
+            </Label>
+
+            <Label style="-fx-font-size: 14px; -fx-text-fill: #7f8c8d; -fx-wrap-text: true;" text="Where every sip and bite is made with love and care. We serve handcrafted cakes and refreshing smoothies made from real fruits and natural ingredients." />
+
+            <HBox spacing="20">
+
+                <VBox spacing="5">
+                    <Label style="-fx-font-size: 16px; -fx-font-weight: bold; -fx-text-fill: #2c3e50;" text="🏆 Since 2018" />
+                    <Label style="-fx-font-size: 12px; -fx-text-fill: #7f8c8d;" text="6 Years Experience" />
+                </VBox>
+            </HBox>
+        </VBox>
+
+        <Separator layoutX="50.0" layoutY="250.0" prefWidth="800.0" />
+
+        <!-- Operating Hours -->
+        <Label layoutX="50.0" layoutY="270.0" style="-fx-font-size: 20px; -fx-font-weight: bold; -fx-text-fill: #2c3e50;" text="🕒 Operating Hours">
+            <font>
+                <Font name="System Bold" size="20.0" />
+            </font>
+        </Label>
+
+        <GridPane hgap="20" layoutX="50.0" layoutY="310.0" prefHeight="120.0" prefWidth="800.0" vgap="10">
+            <columnConstraints>
+                <ColumnConstraints prefWidth="200.0" />
+                <ColumnConstraints prefWidth="150.0" />
+                <ColumnConstraints prefWidth="150.0" />
+            </columnConstraints>
+            <rowConstraints>
+                <RowConstraints prefHeight="30.0" />
+                <RowConstraints prefHeight="30.0" />
+                <RowConstraints prefHeight="30.0" />
+                <RowConstraints prefHeight="30.0" />
+            </rowConstraints>
+
+            <!-- Header Row -->
+            <Label style="-fx-font-weight: bold; -fx-font-size: 14px;" text="Day" GridPane.columnIndex="0" GridPane.rowIndex="0" />
+            <Label style="-fx-font-weight: bold; -fx-font-size: 14px;" text="Opening Time" GridPane.columnIndex="1" GridPane.rowIndex="0" />
+            <Label lineSpacing="20.0" style="-fx-font-weight: bold; -fx-font-size: 14px;" text="Closing Time" GridPane.columnIndex="2" GridPane.rowIndex="0" />
+
+            <!-- Monday - Friday -->
+            <Label style="-fx-font-size: 13px;" text="Monday - Friday" GridPane.columnIndex="0" GridPane.rowIndex="1" />
+            <Label style="-fx-font-size: 13px; -fx-text-fill: #27ae60;" text="7:00 AM" GridPane.columnIndex="1" GridPane.rowIndex="1" />
+            <Label style="-fx-font-size: 13px; -fx-text-fill: #e74c3c;" text="9:00 PM" GridPane.columnIndex="2" GridPane.rowIndex="1" />
+
+            <!-- Saturday -->
+            <Label style="-fx-font-size: 13px;" text="Saturday" GridPane.columnIndex="0" GridPane.rowIndex="2" />
+            <Label style="-fx-font-size: 13px; -fx-text-fill: #27ae60;" text="8:00 AM" GridPane.columnIndex="1" GridPane.rowIndex="2" />
+            <Label style="-fx-font-size: 13px; -fx-text-fill: #e74c3c;" text="10:00 PM" GridPane.columnIndex="2" GridPane.rowIndex="2" />
+
+            <!-- Sunday -->
+            <Label style="-fx-font-size: 13px;" text="Sunday" GridPane.columnIndex="0" GridPane.rowIndex="3" />
+            <Label style="-fx-font-size: 13px; -fx-text-fill: #27ae60;" text="8:00 AM" GridPane.columnIndex="1" GridPane.rowIndex="3" />
+            <Label style="-fx-font-size: 13px; -fx-text-fill: #e74c3c;" text="8:00 PM" GridPane.columnIndex="2" GridPane.rowIndex="3" />
+        </GridPane>
+
+        <Separator layoutX="50.0" layoutY="450.0" prefWidth="800.0" />
+
+        <!-- Contact & Location -->
+        <HBox layoutX="50.0" layoutY="461.0" prefHeight="100.0" prefWidth="800.0" spacing="40">
+
+            <!-- Contact Information -->
+            <VBox prefWidth="250.0" spacing="10">
+                <Label style="-fx-font-size: 18px; -fx-font-weight: bold; -fx-text-fill: #2c3e50;" text="📞 Contact Info">
+                    <font>
+                        <Font name="System Bold" size="18.0" />
+                    </font>
+                </Label>
+                <VBox spacing="5">
+                    <Label style="-fx-font-size: 13px;" text="📍 123 Bakery Street, Mandalay" />
+                    <Label style="-fx-font-size: 13px;" text="📱 +95 9 123 456 789" />
+                    <Label style="-fx-font-size: 13px;" text="✉️ hello@mandalaymixbake.com" />
+                    <Label style="-fx-font-size: 13px;" text="🌐 www.mandalaymixbake.com" />
+                </VBox>
+            </VBox>
+
+            <!-- Services -->
+            <VBox prefWidth="250.0" spacing="10">
+                <Label style="-fx-font-size: 18px; -fx-font-weight: bold; -fx-text-fill: #2c3e50;" text="🎯 Our Services">
+                    <font>
+                        <Font name="System Bold" size="18.0" />
+                    </font>
+                </Label>
+                <VBox spacing="5">
+                    <Label style="-fx-font-size: 13px;" text="• Fresh Baked Cakes  Pastries" />
+                    <Label style="-fx-font-size: 13px;" text="• Custom Birthday Cakes" />
+                    <Label style="-fx-font-size: 13px;" text="• Healthy Smoothies  Juices" />
+                    <Label style="-fx-font-size: 13px;" text="• Table Reservations" />
+                    <Label style="-fx-font-size: 13px;" text="• Catering Services" />
+                </VBox>
+            </VBox>
+
+            <!-- Features -->
+            <VBox prefWidth="250.0" spacing="10">
+                <Label style="-fx-font-size: 18px; -fx-font-weight: bold; -fx-text-fill: #2c3e50;" text="✨ Features">
+                    <font>
+                        <Font name="System Bold" size="18.0" />
+                    </font>
+                </Label>
+                <VBox spacing="5">
+                    <Label style="-fx-font-size: 13px;" text="✅ Free WiFi" />
+                    <Label style="-fx-font-size: 13px;" text="✅ Outdoor Seating" />
+                    <Label style="-fx-font-size: 13px;" text="✅ Air Conditioned" />
+                    <Label style="-fx-font-size: 13px;" text="✅ Parking Available" />
+                    <Label style="-fx-font-size: 13px;" text="✅ Wheelchair Accessible" />
+                </VBox>
+            </VBox>
+
+        </HBox>
+
+    </AnchorPane>
+   <ImageView fitHeight="208.0" fitWidth="180.0" layoutY="603.0" opacity="0.34" pickOnBounds="true" preserveRatio="true">
+      <image>
+         <Image  url="@../Images/Rwave1.png" />
+      </image>
+   </ImageView>
+   <ImageView fitHeight="200.0" fitWidth="266.0" layoutX="1306.0" layoutY="241.0" opacity="0.37" pickOnBounds="true" preserveRatio="true" rotate="540.0">
+      <image>
+         <Image  url="@../Images/Rwave1.png" />
+      </image>
+   </ImageView>
+
+</AnchorPane>

@@ -1,0 +1,135 @@
+.menu-button {
+    -fx-background-color: transparent;
+    -fx-border-color: transparent;
+    -fx-background-radius: 0;
+    -fx-border-radius: 0;
+    -fx-text-fill: #2a2a2a;
+    -fx-font-size: 16px;
+    -fx-font-weight: bold;
+    -fx-alignment: CENTER_LEFT;
+    -fx-padding: 12 20 12 20;
+    -fx-cursor: hand;
+}
+
+.menu-button:hover {
+    -fx-background-color: #C7E6A6; /* light green hover color */
+}
+.menu-button {
+    -fx-max-width: infinity;
+    -fx-alignment: center;
+}
+
+/* styles.css */
+/* styles.css */
+/* styles.css */
+.table-view {
+    -fx-background-color: white;
+    -fx-border-color: #A8C97F;
+    -fx-border-width: 2;
+    -fx-padding: 0;
+}
+
+.table-view .column-header-background {
+    -fx-background-color: #A8C97F;
+    -fx-background-radius: 0;
+    -fx-padding: 0;
+}
+
+.table-view .column-header {
+    -fx-background-color: #A8C97F;
+    -fx-border-color: #8DB760;
+    -fx-border-width: 0 1 0 0;
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+    -fx-font-size: 12px;
+    -fx-alignment: CENTER;
+}
+
+.table-view .column-header .label {
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+    -fx-alignment: CENTER;
+}
+
+.table-view .table-row-cell {
+    -fx-background-color: white;
+    -fx-border-color: transparent;
+    -fx-table-cell-border-color: transparent;
+    -fx-cell-size: 35px;
+}
+
+.table-view .table-row-cell:odd {
+    -fx-background-color: #F5F9EE;
+}
+
+.table-view .table-row-cell:selected {
+    -fx-background-color: #D0E6B1;
+    -fx-text-fill: #2C5530;
+}
+
+.table-view .table-row-cell:hover {
+    -fx-background-color: #E8F2D6;
+}
+
+.table-view .table-cell {
+    -fx-text-fill: #2C5530;
+    -fx-border-color: transparent;
+    -fx-padding: 5px;
+    -fx-alignment: CENTER;
+    -fx-border-width: 0;
+}
+
+/* Hide scrollbar when not needed */
+.table-view .scroll-bar:vertical {
+    -fx-opacity: 0;
+    -fx-pref-width: 0;
+}
+
+.table-view .scroll-bar:horizontal {
+    -fx-opacity: 0;
+    -fx-pref-height: 0;
+}
+
+/* Show scrollbar only when hovering */
+.table-view:hover .scroll-bar:vertical,
+.table-view:hover .scroll-bar:horizontal {
+    -fx-opacity: 1;
+}
+.view-button {
+    -fx-background-color: #007bff;
+    -fx-text-fill: white;
+    -fx-border-radius: 4px;
+    -fx-background-radius: 4px;
+    -fx-padding: 5px 15px;
+}
+
+.view-button:hover {
+    -fx-background-color: #0056b3;
+}
+.stat-card {
+    -fx-background-color: white;
+    -fx-background-radius: 10;
+    -fx-effect: dropshadow(three-pass-box, rgba(0,0,0,0.1), 10, 0, 0, 0);
+    -fx-padding: 20;
+}
+
+.stat-label {
+    -fx-text-fill: #7f8c8d;
+    -fx-font-size: 14px;
+}
+
+.stat-value {
+    -fx-font-size: 32px;
+    -fx-font-weight: bold;
+}
+
+.chart-container {
+    -fx-background-color: white;
+    -fx-background-radius: 10;
+    -fx-effect: dropshadow(three-pass-box, rgba(0,0,0,0.1), 10, 0, 0, 0);
+    -fx-padding: 20;
+}
+
+forLedText.setStyle("-fx-background-color: black; -fx-text-fill: red;");
+forLedText.setMaxWidth(600);
+forLedText.setEllipsisString("");

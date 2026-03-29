@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.layout.AnchorPane?>
+
+<AnchorPane prefHeight="456.0" prefWidth="607.0" style="-fx-background-color: #ffffff;" xmlns="http://javafx.com/javafx/24.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="org.example.smoothieshop.Admin.Employee.ViewEmployeeController">
+
+   <TableView fx:id="employeeTable" layoutX="107.0" layoutY="44.0" prefHeight="456.0" prefWidth="614.0" style="                  -fx-background-color: white;                  -fx-border-color: #A8C97F;                  -fx-border-width: 2;                  -fx-table-cell-border-color: transparent;               ">
+      <columns>
+         <TableColumn fx:id="colId" prefWidth="89.0" text="ID" />
+         <TableColumn fx:id="colName" prefWidth="106.4" text="Name" />
+         <TableColumn fx:id="colPhone" prefWidth="127.2" text="Phone" />
+         <TableColumn fx:id="colGender" prefWidth="92.0" text="Gender" />
+         <TableColumn fx:id="colAge" prefWidth="89.6" text="Age" />
+         <TableColumn fx:id="colRole" prefWidth="102.0" text="Role" />
+      </columns>
+   </TableView>
+</AnchorPane>

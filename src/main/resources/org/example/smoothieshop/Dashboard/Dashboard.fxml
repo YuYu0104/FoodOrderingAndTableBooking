@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.chart.BarChart?>
+<?import javafx.scene.chart.CategoryAxis?>
+<?import javafx.scene.chart.NumberAxis?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
+
+<AnchorPane prefHeight="660.0" prefWidth="1000.0" style="-fx-background-color: white;" xmlns="http://javafx.com/javafx/24.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="org.example.smoothieshop.Dashboard.DashboardController">
+
+    <children>
+        <VBox spacing="20" style="-fx-padding: 20;" AnchorPane.bottomAnchor="0.0" AnchorPane.leftAnchor="0.0" AnchorPane.rightAnchor="-120.0" AnchorPane.topAnchor="0.0">
+
+            <!-- Statistics Cards -->
+            <HBox alignment="CENTER" prefHeight="118.0" prefWidth="100.0" spacing="20">
+                <children>
+                    <VBox prefHeight="118.0" prefWidth="178.0" spacing="10" style="-fx-background-color: #e8f4f8; -fx-background-radius: 10; -fx-padding: 20; -fx-effect: dropshadow(three-pass-box, rgba(0,0,0,0.1), 10, 0, 0, 0);" HBox.hgrow="ALWAYS">
+                        <children>
+                            <Label style="-fx-text-fill: #2c3e50; -fx-font-size: 14px; -fx-font-weight: bold;" text="Total Orders" />
+                            <Label fx:id="totalOrdersLabel" style="-fx-text-fill: #e74c3c; -fx-font-size: 32px; -fx-font-weight: bold;" text="0" />
+                        </children>
+                    </VBox>
+                    <VBox spacing="10" style="-fx-background-color: #f0e8f8; -fx-background-radius: 10; -fx-padding: 20; -fx-effect: dropshadow(three-pass-box, rgba(0,0,0,0.1), 10, 0, 0, 0);" HBox.hgrow="ALWAYS">
+                        <children>
+                            <Label style="-fx-text-fill: #2c3e50; -fx-font-size: 14px; -fx-font-weight: bold;" text="Total Employees" />
+                            <Label fx:id="totalEmployeesLabel" style="-fx-text-fill: #9b59b6; -fx-font-size: 32px; -fx-font-weight: bold;" text="0" />
+                        </children>
+                    </VBox>
+                    <VBox spacing="10" style="-fx-background-color: #e8f8ed; -fx-background-radius: 10; -fx-padding: 20; -fx-effect: dropshadow(three-pass-box, rgba(0,0,0,0.1), 10, 0, 0, 0);" HBox.hgrow="ALWAYS">
+                        <children>
+                            <Label style="-fx-text-fill: #2c3e50; -fx-font-size: 14px; -fx-font-weight: bold;" text="Total Revenue" />
+                            <Label fx:id="totalRevenueLabel" style="-fx-text-fill: #27ae60; -fx-font-size: 32px; -fx-font-weight: bold;" text="0" />
+                        </children>
+                    </VBox>
+                    <VBox prefHeight="118.0" prefWidth="156.0" spacing="10" style="-fx-background-color: #f8f4e8; -fx-background-radius: 10; -fx-padding: 20; -fx-effect: dropshadow(three-pass-box, rgba(0,0,0,0.1), 10, 0, 0, 0);" HBox.hgrow="ALWAYS">
+                        <children>
+                            <Label style="-fx-text-fill: #2c3e50; -fx-font-size: 14px; -fx-font-weight: bold;" text="Total Items" />
+                            <Label fx:id="totalItemsLabel" style="-fx-text-fill: #f39c12; -fx-font-size: 32px; -fx-font-weight: bold;" text="0" />
+                        </children>
+                    </VBox>
+                </children>
+            </HBox>
+
+            <!-- Refresh Button -->
+            <HBox alignment="CENTER_RIGHT">
+                <Button onAction="#refreshDashboard" style="-fx-background-color: #3498db; -fx-text-fill: white; -fx-background-radius: 5; -fx-padding: 10 20; -fx-font-weight: bold;" text="Refresh Data" />
+            </HBox>
+
+            <!-- Revenue Chart -->
+            <VBox spacing="10" style="-fx-background-color: #f8f9fa; -fx-background-radius: 10; -fx-padding: 20; -fx-effect: dropshadow(three-pass-box, rgba(0,0,0,0.1), 10, 0, 0, 0);" VBox.vgrow="ALWAYS">
+                <BarChart fx:id="revenueChart" prefHeight="400">
+                    <xAxis>
+                        <CategoryAxis fx:id="xAxis" />
+                    </xAxis>
+                    <yAxis>
+                        <NumberAxis fx:id="yAxis" />
+                    </yAxis>
+                </BarChart>
+            </VBox>
+        </VBox>
+    </children>
+</AnchorPane>

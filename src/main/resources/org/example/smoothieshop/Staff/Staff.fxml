@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<AnchorPane fx:id="mainPane" prefHeight="400.0" prefWidth="500.0"
+            xmlns="http://javafx.com/javafx/17.0.6"
+            xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="org.example.smoothieshop.Staff.StaffProfileController">
+
+    <VBox spacing="15" AnchorPane.topAnchor="20" AnchorPane.leftAnchor="20" AnchorPane.rightAnchor="20">
+
+        <!-- Header -->
+        <Label text="Staff Profile" style="-fx-font-size: 18px; -fx-font-weight: bold;" />
+
+        <!-- Current User Info -->
+        <VBox spacing="10" style="-fx-background-color: #f0f8ff; -fx-padding: 10; -fx-border-radius: 5;">
+            <Label fx:id="currentUserLabel" style="-fx-font-weight: bold;" />
+        </VBox>
+
+        <!-- Update Name Section -->
+        <VBox spacing="8">
+            <Label text="Update Name:" style="-fx-font-weight: bold;" />
+
+            <GridPane hgap="10" vgap="8">
+                <columnConstraints>
+                    <ColumnConstraints percentWidth="40" />
+                    <ColumnConstraints percentWidth="60" />
+                </columnConstraints>
+
+                <Label text="Current Name:" GridPane.rowIndex="0" GridPane.columnIndex="0" />
+                <TextField fx:id="currentNameField" editable="false" GridPane.rowIndex="0" GridPane.columnIndex="1" />
+
+                <Label text="New Name:" GridPane.rowIndex="1" GridPane.columnIndex="0" />
+                <TextField fx:id="newNameField" promptText="Enter new name" GridPane.rowIndex="1" GridPane.columnIndex="1" />
+            </GridPane>
+
+            <Button fx:id="updateNameButton" onAction="#updateName" text="Update Name"
+                    style="-fx-background-color: #4CAF50; -fx-text-fill: white; -fx-padding: 5 15;" />
+
+            <Label fx:id="nameMessageLabel" style="-fx-font-size: 12px;" />
+        </VBox>
+
+        <!-- Change Password Section -->
+        <VBox spacing="8">
+            <Label text="Change Password:" style="-fx-font-weight: bold;" />
+
+            <GridPane hgap="10" vgap="8">
+                <columnConstraints>
+                    <ColumnConstraints percentWidth="40" />
+                    <ColumnConstraints percentWidth="60" />
+                </columnConstraints>
+
+                <Label text="Current Password:" GridPane.rowIndex="0" GridPane.columnIndex="0" />
+                <PasswordField fx:id="currentPasswordField" promptText="Current password" GridPane.rowIndex="0" GridPane.columnIndex="1" />
+
+                <Label text="New Password:" GridPane.rowIndex="1" GridPane.columnIndex="0" />
+                <PasswordField fx:id="newPasswordField" promptText="New password" GridPane.rowIndex="1" GridPane.columnIndex="1" />
+
+                <Label text="Confirm Password:" GridPane.rowIndex="2" GridPane.columnIndex="0" />
+                <PasswordField fx:id="confirmPasswordField" promptText="Confirm password" GridPane.rowIndex="2" GridPane.columnIndex="1" />
+            </GridPane>
+
+            <Button fx:id="updatePasswordButton" onAction="#updatePassword" text="Change Password"
+                    style="-fx-background-color: #2196F3; -fx-text-fill: white; -fx-padding: 5 15;" />
+
+            <Label fx:id="passwordMessageLabel" style="-fx-font-size: 12px;" />
+        </VBox>
+
+        <!-- Action Buttons -->
+        <HBox spacing="10" alignment="CENTER_RIGHT">
+            <Button onAction="#refreshData" text="Refresh"
+                    style="-fx-background-color: #9E9E9E; -fx-text-fill: white; -fx-padding: 5 15;" />
+            <Button onAction="#closeProfile" text="Close"
+                    style="-fx-background-color: #f44336; -fx-text-fill: white; -fx-padding: 5 15;" />
+        </HBox>
+
+    </VBox>
+</AnchorPane>

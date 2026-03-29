@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.control.Button?>
+<AnchorPane xmlns="http://javafx.com/javafx/8"
+            xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="org.example.smoothieshop.Customer.CustomerInformationController"
+            prefHeight="400.0" prefWidth="400.0">
+
+    <children>
+        <Label layoutX="50" layoutY="40" text="Name:"/>
+        <TextField fx:id="customerNameField" layoutX="150" layoutY="35" prefWidth="200"/>
+
+        <Label layoutX="50" layoutY="90" text="Phone:"/>
+        <TextField fx:id="customerPhoneField" layoutX="150" layoutY="85" prefWidth="200"/>
+
+        <Label layoutX="50" layoutY="140" text="Address:"/>
+        <TextField fx:id="customerAddressField" layoutX="150" layoutY="135" prefWidth="200"/>
+
+        <Button text="Submit Order" layoutX="150" layoutY="200"
+                onAction="#handleSubmitOrder"/>
+    </children>
+</AnchorPane>

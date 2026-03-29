@@ -1,0 +1,329 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.effect.DropShadow?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.shape.Circle?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="800.0" prefWidth="1597.0" xmlns="http://javafx.com/javafx/24.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="org.example.smoothieshop.HomePage.HomePageController">
+    <children>
+
+        <!-- Top Bar -->
+        <AnchorPane prefHeight="42.0" prefWidth="1598.0" style="-fx-background-color: #A8D47A;">
+            <children>
+                <ImageView fitHeight="42.0" fitWidth="57.0" layoutX="14.0" layoutY="6.0" onMouseEntered="#handleMouseEnter" onMouseExited="#handleMouseExit" pickOnBounds="true" preserveRatio="true" style="-fx-cursor: hand;">
+                    <image>
+                        <Image url="@../Images/RLogo.png" />
+                    </image>
+                </ImageView>
+
+                <Label layoutX="85.0" layoutY="7.0" style="-fx-font-weight: bold; -fx-text-fill: #d32f2f; -fx-effect: dropshadow(gaussian, white, 2, 0.5, 0, 0);" text="Mandalay Mix &amp; Bake">
+                    <font>
+                        <Font name="Segoe UI" size="28.0" />
+                    </font>
+                </Label>
+
+                <!-- Navigation Menu in HBox for better positioning -->
+                <HBox fx:id="navHBox" alignment="CENTER" layoutY="6.0" spacing="60" style="-fx-padding: 6 20 6 20;" AnchorPane.leftAnchor="400" AnchorPane.rightAnchor="200">
+                    <children>
+                        <Label onMouseClicked="#GoToHomePage" onMouseEntered="#handleLabelMouseEnter" onMouseExited="#handleLabelMouseExit" style="-fx-cursor: hand; -fx-font-weight: bold;" text="Home" textFill="#5D4037">
+                            <font>
+                                <Font size="18.0" />
+                            </font>
+                        </Label>
+
+                        <Label onMouseClicked="#GoToAbout" onMouseEntered="#handleLabelMouseEnter" onMouseExited="#handleLabelMouseExit" style="-fx-cursor: hand; -fx-font-weight: bold;" text="About" textFill="#5D4037">
+                            <font>
+                                <Font size="18.0" />
+                            </font>
+                        </Label>
+
+                        <Label onMouseClicked="#GoToMenuAndOrder" onMouseEntered="#handleLabelMouseEnter" onMouseExited="#handleLabelMouseExit" style="-fx-cursor: hand; -fx-font-weight: bold;" text="Menu" textFill="#5D4037">
+                            <font>
+                                <Font size="18.0" />
+                            </font>
+                        </Label>
+
+                        <Label onMouseClicked="#GoToTableBooking" onMouseEntered="#handleLabelMouseEnter" onMouseExited="#handleLabelMouseExit" style="-fx-cursor: hand; -fx-font-weight: bold;" text="TableBooking" textFill="#5D4037">
+                            <font>
+                                <Font size="18.0" />
+                            </font>
+                        </Label>
+
+                        <!-- Admin Label with fx:id -->
+                        <Label fx:id="adminNavLabel" onMouseClicked="#GoToAdminLogin" onMouseEntered="#handleLabelMouseEnter" onMouseExited="#handleLabelMouseExit" style="-fx-cursor: hand; -fx-font-weight: bold;" text="Admin" textFill="#5D4037">
+                            <font>
+                                <Font size="18.0" />
+                            </font>
+                        </Label>
+
+                        <!-- Employee Label with fx:id -->
+                        <Label fx:id="employeeNavLabel" onMouseClicked="#GoToChooseRole" onMouseEntered="#handleLabelMouseEnter" onMouseExited="#handleLabelMouseExit" style="-fx-cursor: hand; -fx-font-weight: bold;" text="Employee" textFill="#5D4037">
+                            <font>
+                                <Font size="18.0" />
+                            </font>
+                        </Label>
+
+                        <!-- Help Label -->
+                        <Label fx:id="helpNavLabel" onMouseClicked="#GoToUserManual" onMouseEntered="#handleLabelMouseEnter" onMouseExited="#handleLabelMouseExit" style="-fx-cursor: hand; -fx-font-weight: bold;" text="Help" textFill="#5D4037">
+                            <font>
+                                <Font size="18.0" />
+                            </font>
+                        </Label>
+                    </children>
+                </HBox>
+
+                <!-- Simple Single Circle with Border -->
+                <Circle fx:id="adminCircle" fill="#ff8a8a" layoutX="1545" layoutY="21" radius="18" style="-fx-cursor: hand; -fx-stroke: #ff6b6b; -fx-stroke-width: 3;" visible="false">
+                    <effect>
+                        <DropShadow color="rgba(0,0,0,0.3)" offsetX="0" offsetY="2" radius="8" />
+                    </effect>
+                </Circle>
+
+                <!-- Big Label Inside Circle -->
+                <Label fx:id="adminCycleLabel" layoutX="1538" layoutY="10" style="-fx-cursor: hand;               -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.5), 2, 0.5, 0, 1);               -fx-font-size: 16px;               -fx-font-weight: bold;" textFill="white" visible="false" />
+            </children>
+        </AnchorPane>
+
+        <!-- Middle Section -->
+        <AnchorPane layoutY="53.0" prefHeight="503.0" prefWidth="1598.0" style="-fx-background-color: #ffffff;">
+            <children>
+
+                <!-- Title -->
+                <Label layoutX="295.0" layoutY="75.0" text="🍰 Cake &amp; Smoothie Heaven" textFill="#6B4226">
+                    <font>
+                        <Font name="Segoe Script Bold" size="32.0" />
+                    </font>
+                </Label>
+
+
+                <Label layoutX="295.0" layoutY="149.0" prefWidth="600.0" text="Welcome to Cake &amp; Smoothie Heaven, where every sip and bite is made with love and care. Enjoy our handcrafted cakes — soft, creamy, and baked fresh daily — paired with our refreshing smoothies made from real fruits and natural ingredients. Whether you’re here to relax, refresh, or celebrate, we’ve got the perfect treat for you." textFill="#4B2E05" wrapText="true">
+                    <font>
+                        <Font name="Calibri" size="18.0" />
+                    </font>
+                </Label>
+
+
+                <ImageView fitHeight="315.0" fitWidth="646.0" layoutX="-83.0" layoutY="135.0" opacity="0.44" pickOnBounds="true" preserveRatio="true">
+                    <image>
+                        <Image url="@../Images/Rwave1.png" />
+                    </image>
+                </ImageView>
+                <Button layoutX="515.0" layoutY="328.0" mnemonicParsing="false" onAction="#GoToOrder" prefHeight="42.0" prefWidth="92.0" style="-fx-background-color: #A8D47A; -fx-background-radius: 5; -fx-cursor: hand;" text="Order Now " />
+                <AnchorPane fx:id="ImageTran" layoutX="1100.0" layoutY="40.0" prefHeight="315.0" prefWidth="443.0">
+                    <children>
+                        <ImageView fitHeight="385.0" fitWidth="364.0" layoutX="-15.0" layoutY="-50.0" pickOnBounds="true" preserveRatio="true">
+                            <image>
+                                <Image url="@../Images/Ravocado.png" />
+                            </image>
+                        </ImageView>
+
+                        <ImageView fitHeight="225.0" fitWidth="393.0" layoutX="20.0" layoutY="89.0" pickOnBounds="true" preserveRatio="true">
+                            <image>
+                                <Image url="@../Images/Rwave2.png" />
+                            </image>
+                        </ImageView>
+                    </children>
+                </AnchorPane>
+                <Label fx:id="forLedText" alignment="CENTER" layoutY="460.0" prefHeight="42.0" prefWidth="1598.0" style="-fx-background-color: #ff6b6b; -fx-border-color: #ff5252; -fx-border-width: 2;" textAlignment="CENTER" textFill="white">
+                    <font>
+                        <Font name="Consolas" size="18.0" />
+                    </font>
+                    <effect>
+                        <DropShadow color="rgba(0,0,0,0.3)" radius="5" />
+                    </effect>
+                </Label>
+            </children>
+        </AnchorPane>
+
+        <!-- Bottom Section (Product Cards) -->
+        <AnchorPane layoutY="554.0" prefHeight="246.0" prefWidth="3000.0" style="-fx-background-color: #A8D47A;">
+            <effect>
+                <DropShadow color="rgba(0,0,0,0.2)" offsetY="-5" radius="20" />
+            </effect>
+            <children>
+                <!-- Slider Container -->
+                <AnchorPane fx:id="sliderPane" layoutY="25.0" prefHeight="200.0" prefWidth="3328.0" style="-fx-background-color: transparent;">
+                    <children>
+                        <!-- Original Cards -->
+                        <!-- Mango Smoothie Card -->
+                        <AnchorPane layoutX="108.0" onMouseEntered="#handleProductHover" onMouseExited="#handleProductExit" prefHeight="200.0" prefWidth="200.0" style="-fx-background-color: #E9F5D0; -fx-background-radius: 150; -fx-border-color: transparent; -fx-border-radius: 150;">
+                            <effect>
+                                <DropShadow color="rgba(0,0,0,0.1)" radius="15" />
+                            </effect>
+                            <children>
+                                <ImageView fitHeight="120.0" fitWidth="120.0" layoutX="52.0" layoutY="20.0" onMouseEntered="#handleMouseEnter" onMouseExited="#handleMouseExit" pickOnBounds="true" preserveRatio="true" style="-fx-cursor: hand;">
+                                    <image>
+                                        <Image url="@../Images/RSmoothie1.png" />
+                                    </image>
+                                </ImageView>
+                                <Label layoutX="43.0" layoutY="150.0" style="-fx-cursor: hand; -fx-font-weight: bold;" text="Mango Smoothie" textAlignment="CENTER" textFill="#2E7D32">
+                                    <font>
+                                        <Font size="14.0" />
+                                    </font>
+                                </Label>
+                            </children>
+                        </AnchorPane>
+
+                        <!-- Strawberry Smoothie Card -->
+                        <AnchorPane layoutX="467.0" onMouseEntered="#handleProductHover" onMouseExited="#handleProductExit" prefHeight="200.0" prefWidth="200.0" style="-fx-background-color: #E9F5D0; -fx-background-radius: 150; -fx-border-color: transparent; -fx-border-radius: 150;">
+                            <effect>
+                                <DropShadow color="rgba(0,0,0,0.1)" radius="15" />
+                            </effect>
+                            <children>
+                                <ImageView fitHeight="120.0" fitWidth="120.0" layoutX="55.0" layoutY="20.0" onMouseEntered="#handleMouseEnter" onMouseExited="#handleMouseExit" pickOnBounds="true" preserveRatio="true" style="-fx-cursor: hand;">
+                                    <image>
+                                        <Image url="@../Images/RSmoothie2.png" />
+                                    </image>
+                                </ImageView>
+                                <Label layoutX="30.0" layoutY="150.0" style="-fx-cursor: hand; -fx-font-weight: bold;" text="Strawberry Smoothie" textAlignment="CENTER" textFill="#2E7D32">
+                                    <font>
+                                        <Font size="14.0" />
+                                    </font>
+                                </Label>
+                            </children>
+                        </AnchorPane>
+
+                        <!-- Chocolate Slice Card -->
+                        <AnchorPane layoutX="827.0" layoutY="7.0" onMouseEntered="#handleProductHover" onMouseExited="#handleProductExit" prefHeight="200.0" prefWidth="200.0" style="-fx-background-color: #E9F5D0; -fx-background-radius: 150; -fx-border-color: transparent; -fx-border-radius: 150;">
+                            <effect>
+                                <DropShadow color="rgba(0,0,0,0.1)" radius="15" />
+                            </effect>
+                            <children>
+                                <ImageView fitHeight="120.0" fitWidth="120.0" layoutX="40.0" layoutY="23.0" onMouseEntered="#handleMouseEnter" onMouseExited="#handleMouseExit" pickOnBounds="true" preserveRatio="true" style="-fx-cursor: hand;">
+                                    <image>
+                                        <Image url="@../Images/Rcho.png" />
+                                    </image>
+                                </ImageView>
+                                <Label layoutX="50.0" layoutY="150.0" style="-fx-cursor: hand; -fx-font-weight: bold;" text="Chocolate Slice" textAlignment="CENTER" textFill="#2E7D32">
+                                    <font>
+                                        <Font size="14.0" />
+                                    </font>
+                                </Label>
+                            </children>
+                        </AnchorPane>
+
+                        <!-- Chocolate Cupcake Card -->
+                        <AnchorPane layoutX="1186.0" layoutY="4.0" onMouseEntered="#handleProductHover" onMouseExited="#handleProductExit" prefHeight="200.0" prefWidth="200.0" style="-fx-background-color: #E9F5D0; -fx-background-radius: 150; -fx-border-color: transparent; -fx-border-radius: 150;">
+                            <effect>
+                                <DropShadow color="rgba(0,0,0,0.1)" radius="15" />
+                            </effect>
+                            <children>
+                                <ImageView fitHeight="120.0" fitWidth="120.0" layoutX="48.0" layoutY="20.0" onMouseEntered="#handleMouseEnter" onMouseExited="#handleMouseExit" pickOnBounds="true" preserveRatio="true" style="-fx-cursor: hand;">
+                                    <image>
+                                        <Image url="@../Images/Rcup.png" />
+                                    </image>
+                                </ImageView>
+                                <Label layoutX="37.0" layoutY="150.0" style="-fx-cursor: hand; -fx-font-weight: bold;" text="Chocolate Cupcake" textAlignment="CENTER" textFill="#2E7D32">
+                                    <font>
+                                        <Font size="14.0" />
+                                    </font>
+                                </Label>
+                            </children>
+                        </AnchorPane>
+
+                        <!-- Duplicate Cards for Seamless Animation -->
+                        <!-- Mango Smoothie Card (Duplicate) -->
+                        <AnchorPane layoutX="1545.0" onMouseEntered="#handleProductHover" onMouseExited="#handleProductExit" prefHeight="200.0" prefWidth="200.0" style="-fx-background-color: #E9F5D0; -fx-background-radius: 150; -fx-border-color: transparent; -fx-border-radius: 150;">
+                            <effect>
+                                <DropShadow color="rgba(0,0,0,0.1)" radius="15" />
+                            </effect>
+                            <children>
+                                <ImageView fitHeight="134.0" fitWidth="114.0" layoutX="50.0" onMouseEntered="#handleMouseEnter" onMouseExited="#handleMouseExit" pickOnBounds="true" preserveRatio="true" style="-fx-cursor: hand;">
+                                    <image>
+                                        <Image url="@../Images/Rnew5.png" />
+                                    </image>
+                                </ImageView>
+                                <Label layoutX="43.0" layoutY="150.0" style="-fx-cursor: hand; -fx-font-weight: bold;" text=" Berry Expresso" textAlignment="CENTER" textFill="#2E7D32">
+                                    <font>
+                                        <Font size="14.0" />
+                                    </font>
+                                </Label>
+                            </children>
+                        </AnchorPane>
+
+                        <!-- Strawberry Smoothie Card (Duplicate) -->
+                        <AnchorPane layoutX="1905.0" layoutY="4.0" onMouseEntered="#handleProductHover" onMouseExited="#handleProductExit" prefHeight="200.0" prefWidth="200.0" style="-fx-background-color: #E9F5D0; -fx-background-radius: 150; -fx-border-color: transparent; -fx-border-radius: 150;">
+                            <effect>
+                                <DropShadow color="rgba(0,0,0,0.1)" radius="15" />
+                            </effect>
+                            <children>
+                                <ImageView fitHeight="144.0" fitWidth="104.0" layoutX="48.0" onMouseEntered="#handleMouseEnter" onMouseExited="#handleMouseExit" pickOnBounds="true" preserveRatio="true" style="-fx-cursor: hand;">
+                                    <image>
+                                        <Image url="@../Images/Rnew4.png" />
+                                    </image>
+                                </ImageView>
+                                <Label layoutX="73.0" layoutY="150.0" prefHeight="20.0" prefWidth="68.0" style="-fx-cursor: hand; -fx-font-weight: bold;" text="Tiramisu" textAlignment="CENTER" textFill="#2E7D32">
+                                    <font>
+                                        <Font size="14.0" />
+                                    </font>
+                                </Label>
+                            </children>
+                        </AnchorPane>
+
+                        <!-- Chocolate Slice Card (Duplicate) -->
+                        <AnchorPane layoutX="2264.0" layoutY="7.0" onMouseEntered="#handleProductHover" onMouseExited="#handleProductExit" prefHeight="200.0" prefWidth="200.0" style="-fx-background-color: #E9F5D0; -fx-background-radius: 150; -fx-border-color: transparent; -fx-border-radius: 150;">
+                            <effect>
+                                <DropShadow color="rgba(0,0,0,0.1)" radius="15" />
+                            </effect>
+                            <children>
+                                <ImageView fitHeight="120.0" fitWidth="120.0" layoutX="40.0" layoutY="23.0" onMouseEntered="#handleMouseEnter" onMouseExited="#handleMouseExit" pickOnBounds="true" preserveRatio="true" style="-fx-cursor: hand;">
+                                    <image>
+                                        <Image url="@../Images/Rnew3.png" />
+                                    </image>
+                                </ImageView>
+                                <Label layoutX="46.0" layoutY="150.0" prefHeight="20.0" prefWidth="126.0" style="-fx-cursor: hand; -fx-font-weight: bold;" text="Strawberry Yogurt" textAlignment="CENTER" textFill="#2E7D32">
+                                    <font>
+                                        <Font size="14.0" />
+                                    </font>
+                                </Label>
+                            </children>
+                        </AnchorPane>
+
+                        <!-- Chocolate Cupcake Card (Duplicate) -->
+                        <AnchorPane layoutX="2625.0" onMouseEntered="#handleProductHover" onMouseExited="#handleProductExit" prefHeight="200.0" prefWidth="200.0" style="-fx-background-color: #E9F5D0; -fx-background-radius: 150; -fx-border-color: transparent; -fx-border-radius: 150;">
+                            <effect>
+                                <DropShadow color="rgba(0,0,0,0.1)" radius="15" />
+                            </effect>
+                            <children>
+                                <ImageView fitHeight="120.0" fitWidth="120.0" layoutX="40.0" layoutY="24.0" onMouseEntered="#handleMouseEnter" onMouseExited="#handleMouseExit" pickOnBounds="true" preserveRatio="true" style="-fx-cursor: hand;">
+                                    <image>
+                                        <Image url="@../Images/Rnew2.png" />
+                                    </image>
+                                </ImageView>
+                                <Label layoutX="31.0" layoutY="150.0" prefHeight="20.0" prefWidth="148.0" style="-fx-cursor: hand; -fx-font-weight: bold;" text="Blueberry cheesecake" textAlignment="CENTER" textFill="#2E7D32">
+                                    <font>
+                                        <Font size="14.0" />
+                                    </font>
+                                </Label>
+                            </children>
+                        </AnchorPane>
+                  <AnchorPane layoutX="2983.0" onMouseEntered="#handleProductHover" onMouseExited="#handleProductExit" prefHeight="200.0" prefWidth="200.0" style="-fx-background-color: #E9F5D0; -fx-background-radius: 150; -fx-border-color: transparent; -fx-border-radius: 150;">
+                     <effect>
+                        <DropShadow color="rgba(0,0,0,0.1)" radius="15" />
+                     </effect>
+                     <children>
+                        <ImageView fitHeight="126.0" fitWidth="100.0" layoutX="58.0" layoutY="14.0" onMouseEntered="#handleMouseEnter" onMouseExited="#handleMouseExit" pickOnBounds="true" preserveRatio="true" style="-fx-cursor: hand;">
+                           <image>
+                              <Image url="@../Images/Rnew1.png" />
+                           </image>
+                        </ImageView>
+                        <Label layoutX="58.0" layoutY="150.0" prefHeight="20.0" prefWidth="83.0" style="-fx-cursor: hand; -fx-font-weight: bold;" text="Fruit Cake" textAlignment="CENTER" textFill="#2E7D32">
+                           <font>
+                              <Font size="14.0" />
+                           </font>
+                        </Label>
+                     </children>
+                  </AnchorPane>
+                    </children>
+                </AnchorPane>
+            </children>
+        </AnchorPane>
+
+    </children>
+</AnchorPane>
